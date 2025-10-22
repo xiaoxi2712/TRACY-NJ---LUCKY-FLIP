@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lucky Flip - NJ Gift Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 🎆 Canvas nền (đặt lên đầu, luôn ở dưới cùng) -->
+  <canvas id="fireworksCanvas"></canvas>
+
+  <!-- 🎮 Giao diện chính -->
+  <div class="container">
+    <h1>🎉 Lucky Flip with NJ Gift Card</h1>
+    <div class="rules">
+      <p>🗓 Duration: Oct 24 – Nov 30, 2025 (Nigeria Time)</p>
+      <p>⏰ Valid Transaction Time: 3:00 PM – 3:00 AM (Nigeria Time)</p>
+      <p>🌟 Make transactions to earn 1 star per valid transaction. Collect 6 stars to unlock 1 Lucky Flip!</p>
+      <p>🎮 Click on a card to reveal your prize. Prizes range from ₦500 to ₦2,500!</p>
+    </div>
+
+    <!-- 🃏 Các thẻ bài -->
+    <div class="cards">
+      <div class="row">
+        <img src="1.png" alt="Card 1" class="card" data-index="0">
+        <img src="2.png" alt="Card 2" class="card" data-index="1">
+        <img src="3.png" alt="Card 3" class="card" data-index="2">
+      </div>
+      <div class="row">
+        <img src="4.png" alt="Card 4" class="card" data-index="3">
+        <img src="5.png" alt="Card 5" class="card" data-index="4">
+        <img src="6.png" alt="Card 6" class="card" data-index="5">
+      </div>
+    </div>
+
+    <!-- 🔁 Nút Replay -->
+    <button id="replayBtn">Replay</button>
+  </div>
+
+  <!-- 💬 Popup chúc mừng -->
+  <div id="popup" class="popup">
+    <p id="popupText"></p>
+  </div>
+
+  <!-- 🔊 Âm thanh lật thẻ -->
+  <audio id="flipSound" src="open.mp3"></audio>
+
+  <!-- 📜 Script -->
+  <script src="script.js"></script>
+
+</body>
+</html>
